@@ -1,0 +1,23 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{%static 'css/home.css'%}">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+        <h1>SLMS</h1>
+        <h3>Staff Leave Management Sysetem</h3>
+        <div class="click">
+        <a href="{% url 'login' %}">Login</a>
+        <a href="{% url 'register' %}">Register</a>
+        </div>
+    <br><br><br><br>
+    <footer>
+        @copyright 2026 Dhee Coding Lab (DCL) | All Right Reserved
+    </footer>
+</body>
+</html>

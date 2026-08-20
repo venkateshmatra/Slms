@@ -1,0 +1,44 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Staff Dashboard</title>
+
+    <link rel="stylesheet" href="{% static 'css/staffdash.css' %}">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav>
+    <h1>SLMS Staff</h1>
+    <a href="{% url 'logout' %}" class="logout">Logout</a>
+</nav>
+
+<div class="container">
+
+    <h2>Welcome, {{ request.user.username }}</h2>
+    <p class="welcome">Manage your leave requests easily.</p>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3> Apply Leave</h3>
+            <p>Submit a new leave request quickly.</p>
+            <a href="{% url 'apply_leave' %}">Apply Now</a>
+        </div>
+
+        <div class="card">
+            <h3> My Leave Status</h3>
+            <p>Check all your leave applications.</p>
+            <a href="{% url 'my_leaves' %}">View Leaves</a>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,126 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(135deg,#4facfe,#00c6fb);
+    padding:40px;
+}
+
+h2{
+    text-align:center;
+    color:white;
+    font-size:38px;
+    margin-bottom:25px;
+    text-shadow:2px 2px 8px rgba(0,0,0,.3);
+}
+
+/* Add Staff Button */
+
+body>a:first-of-type{
+    display:inline-block;
+    text-decoration:none;
+    background:#198754;
+    color:white;
+    padding:12px 22px;
+    border-radius:30px;
+    font-weight:600;
+    margin-bottom:25px;
+    transition:.3s;
+}
+
+body>a:first-of-type:hover{
+    background:#157347;
+    transform:translateY(-2px);
+}
+
+/* Table */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 12px 30px rgba(0,0,0,.2);
+}
+
+th{
+    background:#0d6efd;
+    color:white;
+    padding:16px;
+    font-size:17px;
+}
+
+td{
+    padding:16px;
+    text-align:center;
+    border-bottom:1px solid #e5e5e5;
+}
+
+tr:nth-child(even){
+    background:#f8fbff;
+}
+
+tr:hover{
+    background:#dbeafe;
+    transition:.3s;
+}
+
+/* Edit Button */
+
+td a:first-child{
+    display:inline-block;
+    text-decoration:none;
+    background:#ffc107;
+    color:black;
+    padding:8px 16px;
+    border-radius:20px;
+    font-weight:600;
+    margin-right:8px;
+    transition:.3s;
+}
+
+td a:first-child:hover{
+    background:#e0a800;
+}
+
+/* Delete Button */
+
+td a:last-child{
+    display:inline-block;
+    text-decoration:none;
+    background:#dc3545;
+    color:white;
+    padding:8px 16px;
+    border-radius:20px;
+    font-weight:600;
+    transition:.3s;
+}
+
+td a:last-child:hover{
+    background:#bb2d3b;
+}
+
+/* Back Button */
+
+body>a:last-of-type{
+    display:inline-block;
+    margin-top:30px;
+    text-decoration:none;
+    background:#0d6efd;
+    color:white;
+    padding:12px 22px;
+    border-radius:30px;
+    font-weight:600;
+    transition:.3s;
+}
+
+body>a:last-of-type:hover{
+    background:#084298;
+    transform:translateY(-2px);
+}

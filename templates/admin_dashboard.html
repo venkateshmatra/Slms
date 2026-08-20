@@ -1,0 +1,49 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+
+    <link rel="stylesheet" href="{% static 'css/admin_dashboard.css' %}">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav>
+    <h2>SLMS Admin</h2>
+
+    <div>
+        <a href="{% url 'view_leaves' %}">Leave Requests</a>
+        <a href="{% url 'logout' %}" class="logout">Logout</a>
+    </div>
+</nav>
+
+<div class="container">
+
+    <h1>Admin Dashboard</h1>
+    <p>Manage staff leave requests and employees.</p>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Total Leave Requests</h3>
+            <p>View, approve or reject leave requests submitted by staff.</p>
+
+            <a href="{% url 'view_leaves' %}">Open</a>
+        </div>
+
+        <div class="card">
+            <h3>Staff Management</h3>
+            <p>View all registered staff members and manage their details.</p>
+
+            <a href="{% url 'manage_staff' %}">Manage Staff</a>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

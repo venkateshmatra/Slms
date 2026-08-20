@@ -1,0 +1,76 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(135deg,#4facfe,#00c6fb);
+    padding:40px;
+}
+
+h2{
+    text-align:center;
+    color:white;
+    font-size:34px;
+    margin-bottom:30px;
+    text-shadow:2px 2px 8px rgba(0,0,0,.3);
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+}
+
+th{
+    background:#0d6efd;
+    color:white;
+    padding:16px;
+    font-size:17px;
+}
+
+td{
+    padding:15px;
+    text-align:center;
+    border-bottom:1px solid #e5e5e5;
+    color:#444;
+}
+
+tr:nth-child(even){
+    background:#f8fbff;
+}
+
+tr:hover{
+    background:#e9f4ff;
+    transition:.3s;
+}
+
+/* Status Column */
+
+td:nth-child(5){
+    font-weight:600;
+    text-transform:capitalize;
+}
+
+body>a{
+    display:inline-block;
+    margin-top:30px;
+    text-decoration:none;
+    background:#0d6efd;
+    color:white;
+    padding:12px 24px;
+    border-radius:25px;
+    font-weight:600;
+    transition:.3s;
+}
+
+body>a:hover{
+    background:#084298;
+    transform:translateY(-2px);
+}

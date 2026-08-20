@@ -1,0 +1,24 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{%static 'css/login.css'%}">
+</head>
+<body>
+    <h2>SLMS Login</h2>
+    <p>Staff Leave Management Sysetem</p>
+    <form method="Post">
+        {% csrf_token %}
+        <label >Username</label>
+        <input type="text" name="username"  required>
+        <label >Password</label>
+        <input type="password" name="password"  required>
+        <button type="submit">Login</button>
+    </form>
+        <p>Don't  have an account? <a href="{% url 'register' %}">Register</a></p>
+        <p> <a href="{% url 'home' %}">Back to Home||</a></p>
+</body>
+</html>
